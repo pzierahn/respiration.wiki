@@ -1,5 +1,3 @@
-# Proposal
-
 Master thesis: "Investigation of Image Processing Techniques for Camera-Based Respiratory Rate Measurement with Machine
 Learning"
 
